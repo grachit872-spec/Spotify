@@ -1,0 +1,66 @@
+[
+    {
+        "id": "0gf56bg5d853vhf602zxk6",
+        "name" : "Pritam",
+        "image" : "img-1.jpg",
+        "decription" : "demo",
+        "status" : true,
+        "created_at" : "10-02-2025",
+        "updated_at" : "10-02-2025"
+
+    },
+    {
+        "id": "0gf56bg5d853v66j02zxk6",
+        "name" : "Arjit Singh",
+        "image" : "img-2.jpg",
+        "decription" : "demo",
+        "status" : true,
+        "created_at" : "10-02-2025",
+        "updated_at" : "10-02-2025"
+
+    },
+    {
+        "id":"0gf56bgfh653vhf602zxk9",
+        "name" : "Sachin - Jigar",
+        "image" : "img-3.jpg",
+        "decription" : "demo",
+        "status" : true,
+        "created_at" : "10-02-2025",
+        "updated_at" : "10-02-2025"
+
+    },
+    {
+        "id": "0gf56bg5d853vhf648fj6",
+        "name" : "A.R Rahman",
+        "image" : "img-4.jpg",
+        "decription" : "demo",
+        "status" : true,
+        "created_at" : "10-02-2025",
+        "updated_at" : "10-02-2025"
+
+    },
+    {
+        "id": "0gf56dg5d853vhf648fj6",
+        "name" : "Anirudh Ravichander",
+        "image" : "img-7.jpg",
+        "decription" : "demo",
+        "status" : true,
+        "created_at" : "10-02-2025",
+        "updated_at" : "10-02-2025"
+
+    },
+    
+  
+
+    {
+        "id": 1,
+        "name" : "Vishal-Shekhar",
+        "image" : "img-5.jpg",
+        "decription" : "demo",
+        "status" : true,
+        "created_at" : "10-02-2025",
+        "updated_at" : "10-02-2025"
+
+    }
+  
+]
